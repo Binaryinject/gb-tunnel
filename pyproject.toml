@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gb-tunnel"
+version = "0.1.0"
+description = "Standalone Pipi frpc tunnel controller, logon starter, and Gemini window watcher."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["gb-core>=0.1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
